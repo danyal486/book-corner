@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookcorner — Sign In / Sign Up</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-wrap">
+      <a href="home.html" class="brand">
+        <img src="book icon.jpg" alt="Bookcorner Logo" class="brand-logo" />
+        <span>Bookcorner</span>
+      </a>
+      <nav class="nav-menu">
+        <a href="home.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="bookdetails.html">Book Details</a>
+        <a href="login.html" class="nav-btn active-btn">Sign In</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="view">
+    <div id="authNotice" class="notice hidden">
+      <span id="authNoticeText"></span>
+      <button type="button" onclick="hideNotice()">&times;</button>
+    </div>
+
+    <div class="box auth-box">
+      <h2>Bookcorner</h2>
+      <p class="quote">Discover Worlds Within Words.</p>
+
+      <div class="auth-tabs">
+        <button type="button" id="loginTabBtn" class="btn" onclick="showAuthForm('login')">Log In</button>
+        <button type="button" id="signupTabBtn" class="btn-light" onclick="showAuthForm('signup')">Sign Up</button>
+      </div>
+
+      <form id="loginForm" onsubmit="loginUser(event)">
+        <label for="loginUser">Username</label>
+        <input type="text" id="loginUser" required placeholder="Enter username" />
+
+        <label for="loginPass">Password</label>
+        <input type="password" id="loginPass" required placeholder="Enter password" />
+
+        <div class="row-between">
+          <label class="inline"><input type="checkbox" /> Remember me</label>
+          <a href="#forgot" onclick="showNotice('Password reset link sent.'); return false;">Forgotten password?</a>
+        </div>
+
+        <button type="submit" class="btn full">Log In</button>
+        <p class="switch-text">Don't have an account? <a href="#signup" onclick="showAuthForm('signup'); return false;">Sign Up</a></p>
+      </form>
+
+      <form id="signupForm" class="hidden" onsubmit="signupUser(event)">
+        <label for="regName">Name</label>
+        <input type="text" id="regName" required placeholder="Full name" />
+
+        <label for="regPhone">Phone No.</label>
+        <input type="tel" id="regPhone" required placeholder="0300-0000000" />
+
+        <label for="regEmail">Email</label>
+        <input type="email" id="regEmail" required placeholder="you@example.com" />
+
+        <label for="regPass">Password</label>
+        <input type="password" id="regPass" required placeholder="Create password" />
+
+        <label for="regConfirm">Confirm Password</label>
+        <input type="password" id="regConfirm" required placeholder="Confirm password" />
+
+        <button type="submit" class="btn full">Sign Up</button>
+        <p class="switch-text">Already have an account? <a href="#login" onclick="showAuthForm('login'); return false;">Log In</a></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-wrap">
+      <div><h3>Bookcorner</h3><p>Discover Worlds Within Words.</p></div>
+      <div><h4>Quick Links</h4><ul class="footer-links"><li><a href="home.html">Home</a></li><li><a href="categories.html">Categories</a></li><li><a href="bookdetails.html">Book Details</a></li></ul></div>
+      <div><h4>Contact Us</h4><ul class="footer-links"><li><a href="https://instagram.com/bookcorner" target="_blank">Instagram: @bookcorner.pk</a></li><li><a href="https://facebook.com/bookcorner" target="_blank">Facebook: facebook.com/bookcorner</a></li><li><a href="mailto:bookcorner.contact@gmail.com">Gmail: bookcorner.contact@gmail.com</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Bookcorner. All rights reserved.</div>
+  </footer>
+
+  <script src="login.js"></script>
+</body>
+</html>

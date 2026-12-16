@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookcorner — Book Details</title>
+  <link rel="stylesheet" href="bookdetails.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-wrap">
+      <a href="home.html" class="brand">
+        <img src="book icon.jpg" alt="Bookcorner Logo" class="brand-logo" />
+        <span>Bookcorner</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="home.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="bookdetails.html" class="active-link">Book Details</a>
+        <a href="login.html" class="nav-btn">Sign In</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="view">
+    <div id="orderNotice" class="notice hidden">
+      <span id="orderNoticeText"></span>
+      <button type="button" onclick="hideNotice()">&times;</button>
+    </div>
+
+    <div class="box">
+      <div class="header-row">
+        <h2>Book Details</h2>
+        <a href="index.html" class="btn-light">Back to Home</a>
+      </div>
+      <div id="bookDetailsArea" class="details-row"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-wrap">
+      <div><h3>Bookcorner</h3><p>Discover Worlds Within Words.</p></div>
+      <div><h4>Quick Links</h4><ul class="footer-links"><li><a href="home.html">Home</a></li><li><a href="categories.html">Categories</a></li><li><a href="bookdetails.html">Book Details</a></li></ul></div>
+      <div><h4>Contact Us</h4><ul class="footer-links"><li><a href="https://instagram.com/bookcorner" target="_blank">Instagram: @bookcorner.pk</a></li><li><a href="https://facebook.com/bookcorner" target="_blank">Facebook: facebook.com/bookcorner</a></li><li><a href="mailto:bookcorner.contact@gmail.com">Gmail: bookcorner.contact@gmail.com</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Bookcorner. All rights reserved.</div>
+  </footer>
+
+  <script src="bookdetails.js"></script>
+</body>
+</html>
